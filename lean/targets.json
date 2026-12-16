@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234200-4051-ErdosMaximumModulusPointCountUpperLimit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a3cae518105b0fbf6ca7f50a5329128976439f207f2f1592503cb2abb0310cc2",
+      "source": {
+        "revision": "f082b4d390d512cce71d2ed3b19ccf27219b2d98",
+        "path": "README.md",
+        "sha256": "34d4b73fcbae1ea6a6d852a39b2d08d3b289cd2822decb1399c962d8fd52af3a",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Hayman [Ha74], Problem 2.16, first question on arbitrarily many maximum-modulus points at arbitrarily large radii. Erdős Problems 1117, first displayed question.",
+        "prior_credit": "Paul Erdős posed the question as recorded by Hayman. Fritz Herzog and George Piranian answered this part affirmatively by constructing an entire function with exactly as many maximum-modulus points on each positive integer radius as the value of that radius."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive real radius $r$, let $M_f(r)=\\max_{|z|=r}|f(z)|$ and let $\\nu_f(r)$ count the distinct points $z$ on the circle $|z|=r$ at which $|f(z)|=M_f(r)$.\n\nCan a single entire function satisfying the assumptions have the following limit behavior?\n\n$$\n\\limsup_{r\\to+\\infty}\\nu_f(r)=+\\infty\n$$\n\nEquivalently, can one function have at least any prescribed number of maximum-modulus points at arbitrarily large radii?",
+          "title": "Erdős’s question on the upper limit of the number of maximum-modulus points",
+          "value": "This target captures how large the number of exact maximizers can become along a sequence of radii tending to infinity."
+        },
+        "zh": {
+          "statement": "对任意正实数半径 $r$，记 $M_f(r)=\\max_{|z|=r}|f(z)|$，并用 $\\nu_f(r)$ 表示圆周 $|z|=r$ 上满足 $|f(z)|=M_f(r)$ 的不同点的个数。\n\n是否存在一个满足上述假设的整函数，具有以下极限行为？\n\n$$\n\\limsup_{r\\to+\\infty}\\nu_f(r)=+\\infty\n$$\n\n也就是说，对任意给定的点数下界，能否在任意大的某些半径上达到这个下界？",
+          "title": "埃尔德什关于最大模点数上极限的问题",
+          "value": "这个形式化目标刻画了沿一列趋于无穷的半径，精确最大模点的个数能达到多大。"
+        }
+      }
+    }
+  }
 }
